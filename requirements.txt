@@ -1,0 +1,9 @@
+streamlit
+ollama
+python-dotenv
+pandas
+openpyxl
+pypdf
+python-docx
+Pillow
+tabulate
